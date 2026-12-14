@@ -574,13 +574,14 @@ header.container-section .navbar nav ul li a:hover {
   transform: translate(-50%, -50%);
   padding: 90px 0 0;
 }
-.first-secton .popup-section .popup a.close-popup {
+.first-secton .popup-section .popup .close-popup {
   display: inline-block;
   position: absolute;
   top: 45px;
   right: -35px;
   background: #000;
   border-radius: 50%;
+  cursor: pointer;
 }
 .first-secton .table, .first-secton .table-sec {
   margin-top: 125px;
@@ -662,12 +663,13 @@ header.container-section .navbar nav ul li a:hover {
   background: #3d5f00;
   opacity: 0.53;
 }
-.first-secton .table .table-cell .image .img-box a.open, .first-secton .table-sec .table-cell .image .img-box a.open {
+.first-secton .table .table-cell .image .img-box .open, .first-secton .table-sec .table-cell .image .img-box .open {
   display: inline-block;
   position: absolute;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
+  cursor: pointer;
 }
 .first-secton .table .table-cell .left-content h3, .first-secton .table-sec .table-cell .left-content h3 {
   font-size: 50px;
