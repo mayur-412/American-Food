@@ -422,7 +422,7 @@ header.container-section .navbar nav ul li a:hover {
     line-height: 52px;
   }
 }
-.banner-section .left-banner h3 {
+.banner-section .left-banner h2 {
   font-size: 45px;
   line-height: 46px;
   color: #3d5f00;
@@ -433,18 +433,18 @@ header.container-section .navbar nav ul li a:hover {
   position: relative;
 }
 @media only screen and (max-width: 1024px) {
-  .banner-section .left-banner h3 {
+  .banner-section .left-banner h2 {
     font-size: 40px;
     line-height: 42px;
   }
 }
 @media only screen and (max-width: 979px) {
-  .banner-section .left-banner h3 {
+  .banner-section .left-banner h2 {
     font-size: 30px;
     line-height: 32px;
   }
 }
-.banner-section .left-banner h3:before {
+.banner-section .left-banner h2:before {
   content: "";
   border-bottom: 2px solid #3d5f00;
   position: absolute;
@@ -453,13 +453,13 @@ header.container-section .navbar nav ul li a:hover {
   left: 0;
 }
 @media only screen and (max-width: 1024px) {
-  .banner-section .left-banner h3:before {
+  .banner-section .left-banner h2:before {
     bottom: -15px;
     width: 280px;
   }
 }
 @media only screen and (max-width: 979px) {
-  .banner-section .left-banner h3:before {
+  .banner-section .left-banner h2:before {
     width: 210px;
   }
 }
@@ -995,7 +995,7 @@ header.container-section .navbar nav ul li a:hover {
     text-align: center;
   }
 }
-.third-section .box-sec h4 {
+.third-section .box-sec h3 {
   font-size: 33px;
   line-height: 35px;
   color: #3d5f00;
@@ -1007,7 +1007,7 @@ header.container-section .navbar nav ul li a:hover {
   margin-top: 5px;
 }
 @media only screen and (max-width: 1024px) {
-  .third-section .box-sec h4 {
+  .third-section .box-sec h3 {
     letter-spacing: 9px;
     font-size: 30px;
     line-height: 32px;
@@ -1323,7 +1323,7 @@ header.container-section .navbar nav ul li a:hover {
     text-align: center;
   }
 }
-.five-section .box-section h4 {
+.five-section .box-section h3 {
   font-size: 33px;
   line-height: 35px;
   color: #3d5f00;
@@ -1335,7 +1335,7 @@ header.container-section .navbar nav ul li a:hover {
   margin-top: 22px;
 }
 @media only screen and (max-width: 1024px) {
-  .five-section .box-section h4 {
+  .five-section .box-section h3 {
     font-size: 30px;
     line-height: 32px;
     letter-spacing: 9px;
